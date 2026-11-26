@@ -1,0 +1,12 @@
+.DS_Store
+~$*
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+Projects/Inventory-Manager/
+Projects/issue-tracker/
+Projects/VulpesCRM/
+Projects/Python-Flask-Sqlite-RestApi-WebApp/
+Projects/student-management-using-django/
