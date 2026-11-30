@@ -180,6 +180,7 @@ General admissibility:
 - Agent proposes; learner says only “yes/continue/save it” -> weak evidence.
 - Agent autonomously diagnoses/fixes/tests -> system-performance evidence, not learner regulation.
 - Teacher scaffold is followed correctly -> may support profile-defined knowledge application, but independence should be qualified.
+- Learner acts on prior unverified work only when a later dependency, blocker, or failure forces contact -> evidence of response once confronted, not deliberate monitoring or verification; check timing and task sequence, and judge the follow-up action separately.
 
 Before crediting learner planning, compare candidate prompts with the supplied assignment and starter templates. Record the learner's observable adaptation or evaluation beyond the scaffold. Copying a planning prompt alone does not establish a profile-defined planning or regulation construct.
 
